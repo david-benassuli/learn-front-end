@@ -1,0 +1,12 @@
+header {
+    flex-flow: row nowrap;
+}
+
+main section#cards {
+    display: grid;
+    grid-template: auto auto auto / 1fr 1fr;
+}
+
+main section#cards div.card {
+    width: 85%;
+}

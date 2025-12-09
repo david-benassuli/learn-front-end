@@ -1,0 +1,199 @@
+:root {
+    --blue: #155DFC;
+    --bg-html: #EFF6FF;
+    --color-palette: #9810FA;
+    --bg-pallete: #FAF5FF;
+    --color-js: #D08700;
+    --bg-js: #FEFCE8;
+    --color-community: #00A63E;
+    --bg-community: #F0FDF4;
+    --color-rocket: #E7000B;
+    --bg-rocket: #FEF2F2;
+    --color-book: #4F39F6;
+    --bg-book: #EEF2FF;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    display: grid;
+    gap: 180px;
+    padding: 80px 60px;
+}
+
+h1, h2 {
+    font-weight: 200;
+}
+
+p{
+    color: #4A5565;
+}
+
+header {
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+header div#div-menu {
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    gap: 15px
+}
+
+header div#div-menu h1 {
+    font-size: 4em;
+}
+
+header div#div-menu h1 span#span-blue {
+    color: var(--blue);
+}
+
+header div#div-menu p {
+    line-height: 1.5em;
+    font-size: 1.2em;
+}
+
+div#div-btn {
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 10px;
+}
+
+div#div-btn button {
+    border-radius: 10px;
+    padding: 20px;
+}
+
+div#div-btn button#btn1 {
+    background-color: var(--blue);
+    color: white;
+    border: none;
+    transition: background-color .3s;
+}
+
+div#div-btn button#btn1:hover {
+    background-color: #124dcc;
+    cursor: pointer;
+}
+
+div#div-btn button#btn2 {
+    background-color: white;
+    border: 1px solid rgba(0, 0, 0, 0.144);
+    transition: border .3s;
+}
+
+div#div-btn button#btn2:hover {
+    border: 1px solid rgba(0, 0, 0, 0.418);
+    cursor: pointer;
+}
+
+div#div-img {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: center;
+}
+
+div#div-img img {
+    box-shadow: 0px 8px 18px rgba(0, 0, 0, 0.185);
+    border-radius: 15px;
+    width: 100%;
+}
+
+main {
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+    gap: 60px;
+}
+
+main div#div-title {
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+    gap: 10px;
+}
+
+main div#div-title h1 {
+    font-size: 2.3em;
+}
+
+main div#div-title p{
+    text-align: center;
+    font-size: 1.2em;
+    line-height: 1.3em;
+}
+
+main section#cards {
+    display: flex;
+    flex-flow: row wrap;
+    gap: 30px;
+}
+
+/* main section#cards {
+    display: grid;
+    grid-template: auto auto auto / 1fr 1fr;
+} */
+
+main section#cards div.card {
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 20px;
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    border-radius: 20px;
+    padding: 30px;
+    line-height: 1.6em;
+    transition: box-shadow .3s;
+}
+
+main section#cards div.card:hover {
+    box-shadow: 0px 5px 8px rgba(0, 0, 0, 0.233);
+}
+
+span:not(#span-blue) {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    padding: 10px;
+    width: 25px;
+    height: 25px;
+}
+
+#icon-html {
+    background-color: var(--bg-html);
+    color: var(--blue);
+}
+
+#icon-palette {
+    background-color: var(--bg-pallete);
+    color: var(--color-palette);
+}
+
+#icon-js {
+    background-color: var(--bg-js);
+    color: var(--color-js);
+}
+
+#icon-community {
+    background-color: var(--bg-community);
+    color: var(--color-community);
+}
+
+#icon-rocket {
+    background-color: var(--bg-rocket);
+    color: var(--color-rocket);
+}
+
+#icon-book {
+    background-color: var(--bg-book);
+    color: var(--color-book);
+}
